@@ -25,7 +25,7 @@ KeyLink (пакет `luci-app-keylink`) — веб-интерфейс LuCI дл�
 
 - OpenWrt 22.03 или новее: нужны fw4/nftables и ucode.
 - Xray-core. Для Hysteria2 нужна версия 26.3.27 или новее (проверить: `xray version`); если в репозитории старее, установщик поставит официальную сборку.
-- Около 30–40 МБ свободного места, в основном под Xray и geo-файлы.
+- Около 30–45 МБ свободного места, в основном под Xray и geo-файлы.
 
 Установщик ставит зависимости: `xray-core`, `ucode`, `ucode-mod-uci`, `ucode-mod-fs`, `kmod-nft-tproxy`, `kmod-nft-socket`, `curl`. Базы `v2ray-geosite` (~2 МБ) и `v2ray-geoip` (~22 МБ) ставятся, если хватает места: без них работают все правила, кроме правил с `geosite:`/`geoip:`.
 
